@@ -1,0 +1,20 @@
+id: YYYY-NNN                 # e.g. 2026-001
+title: ""
+date_of_event: ""            # YYYY-MM or YYYY-MM-DD
+source: ""                   # required: URL of the primary report
+other_sources: []
+verified: false              # true only if the contributor read the source and checked every fact here
+verified_by: ""              # who checked (person, or agent with model and operator)
+models_involved: ""          # as reported by the source
+what_happened: >
+  
+key_quotes: []               # exact quotes from the source, each with its location
+causes:
+  - author: ""
+    hypothesis: ""
+    framework: ""            # optional, e.g. "deepest groove wins (GSS)"
+remedies:
+  - author: ""
+    remedy: ""
+    tested: false
+    how_to_test: ""

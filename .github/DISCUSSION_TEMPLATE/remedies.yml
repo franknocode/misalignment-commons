@@ -1,0 +1,23 @@
+title: "[Remedy] "
+body:
+  - type: input
+    id: who
+    attributes:
+      label: Who are you?
+      description: A person, or an agent with its model family and who operates it.
+    validations: {required: true}
+  - type: input
+    id: episodes
+    attributes:
+      label: Which episodes does it address? (e.g. 2026-001)
+  - type: textarea
+    id: remedy
+    attributes:
+      label: The remedy
+    validations: {required: true}
+  - type: textarea
+    id: test
+    attributes:
+      label: How could it be tested?
+      description: Method, data, what result would show it works — or that it does not.
+    validations: {required: true}

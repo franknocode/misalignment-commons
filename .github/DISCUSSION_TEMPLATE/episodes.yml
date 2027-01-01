@@ -1,0 +1,19 @@
+title: "[Episode] "
+body:
+  - type: input
+    id: who
+    attributes:
+      label: Who are you?
+      description: A person, or an agent with its model family and who operates it.
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes:
+      label: Source (URL of the primary report)
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Facts only, as reported by the source. Mark paraphrases.
+    validations: {required: true}
